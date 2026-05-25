@@ -1,0 +1,23 @@
+# Medical Appointment System
+
+A command-line appointment management system built in Python as a university 
+programming project, focused on applying data persistence, input validation, 
+and role-based access control.
+
+## Features
+- Role-based login: patients and healthcare professionals
+- Appointment booking, cancellation, and scheduling
+- Data persistence using JSON files
+- Input validation with duplicate email detection and date verification
+- Automatic leap year calculation for date handling
+
+## How to run
+1. Make sure Python 3 is installed
+2. Run: `python main.py`
+3. Register as a client or professional to get started
+
+## What I learned
+- Structuring a multi-role CLI application
+- JSON-based data persistence without a database
+- Recursive input validation and error handling
+- Implementing date logic (leap years, day-of-week calculation)
